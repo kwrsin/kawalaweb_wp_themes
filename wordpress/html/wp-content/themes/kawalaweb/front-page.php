@@ -89,6 +89,26 @@
         <div>
             <div class="cards">
                 <div class="card clearfix">
+                    <div class="artwork east">
+                        <h4>ICON SHELF</h4>
+                        <div>
+                            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/icon_shelf.png" alt="">
+                        </div>
+                        <h5>2026-12</h5>
+                    </div>
+                    <span>
+                      ICON SHELF ♥️
+
+                      Meet <b>ICON SHELF</b> — a customizable URL icon launcher PWA co-created by kwrsin & Antigravity!<br>
+                      Organize your favorite links in frosted-glass group frames, customize icon shapes & favicons, navigate with keyboard shortcuts (`F2`, `H/J/K/L`, `Ctrl+J/K`), and import/export everything as JSON.<br/>
+                      <br/>
+                      <br/>
+                      Try it 👉 <a href="https://kwrsin.github.io/icon_shelf/" target="_blank" >here</a>!
+                   </span>
+                </div>
+
+
+                <div class="card clearfix">
                     <div class="artwork west">
                         <h4>Light Weight Simple Memo</h4>
                         <div>
@@ -98,9 +118,9 @@
                     </div>
                     <span>
                       Meet Light Weight Simple Memo 📝
-                      A tiny memo pad for Markdown & HTML. Auto-save, preview/edit toggle, find & replace, dark mode, and it works offline as a PWA. No sign-up, no server. Your notes stay on your device.
-
-                      #Markdown #PWA #productivity
+                      A tiny memo pad for Markdown & HTML. Auto-save, preview/edit toggle, find & replace, dark mode, and it works offline as a PWA. No sign-up, no server. Your notes stay on your device.<br/>
+                      <br/>
+                      #Markdown #PWA #productivity<br/>
                       Try it 👉 <a href="https://kwrsin.github.io/lwsm" target="_blank" >here</a>!
                    </span>
                 </div>
